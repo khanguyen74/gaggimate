@@ -837,6 +837,10 @@ msgstr "Scegli un'altra macchina"
 msgid "Choose which source to prefer when both hardware and Bluetooth scales are available."
 msgstr "Scegli quale sorgente preferire quando sono disponibili sia la bilancia hardware sia quella Bluetooth."
 
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Christmas"
+msgstr "Natale"
+
 #: src/pages/Settings/tabs/CleaningSection.jsx
 msgid "Cleaning & Maintenance"
 msgstr "Pulizia e manutenzione"
@@ -5136,6 +5140,10 @@ msgctxt "update channel"
 msgid "Stable"
 msgstr "Stabile"
 
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Standard"
+msgstr "Standard"
+
 #: src/pages/ShotAnalyzer/components/analysisTable/ColumnControls.jsx
 msgctxt "column preset"
 msgid "Standard"
@@ -5155,6 +5163,10 @@ msgstr "Luminosità in standby (0-16)"
 #: src/pages/Settings/tabs/GeneralTab.jsx
 msgid "Standby Brightness Timeout"
 msgstr "Timeout luminosità standby"
+
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Standby Logo"
+msgstr "Logo in standby"
 
 #: src/pages/Settings/tabs/GeneralTab.jsx
 msgid "Standby Timeout"

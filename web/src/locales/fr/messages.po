@@ -833,6 +833,10 @@ msgstr "Choisir une autre machine"
 msgid "Choose which source to prefer when both hardware and Bluetooth scales are available."
 msgstr "Choisissez la source à privilégier lorsque des balances matérielles et Bluetooth sont disponibles."
 
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Christmas"
+msgstr "Noël"
+
 #: src/pages/Settings/tabs/CleaningSection.jsx
 msgid "Cleaning & Maintenance"
 msgstr "Nettoyage et entretien"
@@ -5132,6 +5136,10 @@ msgctxt "update channel"
 msgid "Stable"
 msgstr "Stable"
 
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Standard"
+msgstr "Standard"
+
 #: src/pages/ShotAnalyzer/components/analysisTable/ColumnControls.jsx
 msgctxt "column preset"
 msgid "Standard"
@@ -5151,6 +5159,10 @@ msgstr "Luminosité en veille (0-16)"
 #: src/pages/Settings/tabs/GeneralTab.jsx
 msgid "Standby Brightness Timeout"
 msgstr "Délai de luminosité de veille"
+
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Standby Logo"
+msgstr "Logo de veille"
 
 #: src/pages/Settings/tabs/GeneralTab.jsx
 msgid "Standby Timeout"
