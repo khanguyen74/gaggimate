@@ -833,6 +833,10 @@ msgstr "別のマシンを選択"
 msgid "Choose which source to prefer when both hardware and Bluetooth scales are available."
 msgstr "ハードウェアスケールと Bluetooth スケールの両方が利用できる場合に、どちらを優先するかを選択します。"
 
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Christmas"
+msgstr "クリスマス"
+
 #: src/pages/Settings/tabs/CleaningSection.jsx
 msgid "Cleaning & Maintenance"
 msgstr "クリーニングとメンテナンス"
@@ -5132,6 +5136,10 @@ msgctxt "update channel"
 msgid "Stable"
 msgstr "Stable"
 
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Standard"
+msgstr "標準"
+
 #: src/pages/ShotAnalyzer/components/analysisTable/ColumnControls.jsx
 msgctxt "column preset"
 msgid "Standard"
@@ -5151,6 +5159,10 @@ msgstr "スタンバイ時の輝度（0-16）"
 #: src/pages/Settings/tabs/GeneralTab.jsx
 msgid "Standby Brightness Timeout"
 msgstr "スタンバイ輝度のタイムアウト"
+
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Standby Logo"
+msgstr "スタンバイロゴ"
 
 #: src/pages/Settings/tabs/GeneralTab.jsx
 msgid "Standby Timeout"

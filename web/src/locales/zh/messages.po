@@ -833,6 +833,10 @@ msgstr "选择其他咖啡机"
 msgid "Choose which source to prefer when both hardware and Bluetooth scales are available."
 msgstr "选择同时存在硬件秤和蓝牙秤时优先使用的来源。"
 
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Christmas"
+msgstr "圣诞节"
+
 #: src/pages/Settings/tabs/CleaningSection.jsx
 msgid "Cleaning & Maintenance"
 msgstr "清洁与维护"
@@ -5132,6 +5136,10 @@ msgctxt "update channel"
 msgid "Stable"
 msgstr "稳定版"
 
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Standard"
+msgstr "标准"
+
 #: src/pages/ShotAnalyzer/components/analysisTable/ColumnControls.jsx
 msgctxt "column preset"
 msgid "Standard"
@@ -5151,6 +5159,10 @@ msgstr "待机亮度 (0-16)"
 #: src/pages/Settings/tabs/GeneralTab.jsx
 msgid "Standby Brightness Timeout"
 msgstr "待机亮度超时"
+
+#: src/pages/Settings/tabs/GeneralTab.jsx
+msgid "Standby Logo"
+msgstr "待机标志"
 
 #: src/pages/Settings/tabs/GeneralTab.jsx
 msgid "Standby Timeout"
