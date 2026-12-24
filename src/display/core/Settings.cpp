@@ -364,6 +364,8 @@ void Settings::setMainBrightness(int main_brightness) { mainBrightness.set(main_
 
 void Settings::setStandbyBrightness(int standby_brightness) { standbyBrightness.set(standby_brightness); }
 
+void Settings::setChristmasStandbyEnabled(bool enabled) { christmasStandby.set(enabled); }
+
 void Settings::setStandbyBrightnessTimeout(int standby_brightness_timeout) {
     standbyBrightnessTimeout.set(standby_brightness_timeout);
 }

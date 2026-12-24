@@ -87,6 +87,7 @@ class DefaultUI {
   private:
     void setupPanel();
     void setupState();
+    void updateStandbyLogo();
 
     void handleScreenChange();
     void updateAccessQrCode(lv_obj_t *qrcode);
@@ -203,8 +204,7 @@ class DefaultUI {
     bool welcomeActive = false; // first-run welcome screen, shown until setup is done or skipped
     int grindAvailable = false;
 
-    // Seasonal flags
-    int christmasMode = false;
+    lv_obj_t *christmasStandbyArt = nullptr;
 
     bool rerender = false;
     bool touchFlushHeld = false;

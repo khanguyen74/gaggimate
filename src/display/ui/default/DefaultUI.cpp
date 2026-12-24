@@ -1,4 +1,5 @@
 #include "DefaultUI.h"
+#include "StandbyChristmasArt.h"
 
 #include <WiFi.h>
 #include <display/core/Controller.h>
@@ -238,6 +239,7 @@ void DefaultUI::init() {
     pluginManager->on("settings:changed", [this](Event const &) {
         if (welcomeActive && controller->getSettings().isSetupDone())
             onWelcomeContinue();
+        rerender = true;
     });
     pluginManager->on("controller:brew:start", [this](Event const &event) { changeScreen(SCREEN_ID_STATUS_SCREEN); });
     pluginManager->on("controller:brew:clear", [this](Event const &event) {
@@ -398,6 +400,7 @@ void DefaultUI::loop() {
         effect_mgr.evaluate_all();
 
         if (currentScreen == SCREEN_ID_STANDBY_SCREEN) {
+            updateStandbyLogo();
             if (standbyEnterTime > 0) {
                 const Settings &settings = controller->getSettings();
                 const unsigned long now = millis();
@@ -579,6 +582,7 @@ void DefaultUI::onVolumetricDelete() {
 
 void DefaultUI::setupPanel() {
     ui_init();
+    updateStandbyLogo();
     gaugeSetpointsInside = controller->areGaugeSetpointsInside();
     applyGaugeSetpointStyle(gaugeSetpointsInside);
     setupState();
@@ -604,6 +608,25 @@ void DefaultUI::setupPanel() {
     // Set initial brightness based on settings
     const ::Settings &settings = controller->getSettings();
     setBrightness(settings.getMainBrightness());
+}
+
+void DefaultUI::updateStandbyLogo() {
+    if (objects.standby_screen == nullptr)
+        return;
+
+    const bool christmas = controller->getSettings().isChristmasStandbyEnabled();
+    if (christmas && christmasStandbyArt == nullptr) {
+        christmasStandbyArt = lv_img_create(objects.standby_screen);
+        lv_img_set_src(christmasStandbyArt, &standbyChristmasImage);
+        lv_obj_align(christmasStandbyArt, LV_ALIGN_CENTER, -20, -10);
+        lv_obj_clear_flag(christmasStandbyArt, LV_OBJ_FLAG_CLICKABLE);
+        lv_obj_add_event_cb(
+            christmasStandbyArt,
+            [](lv_event_t *event) { *static_cast<lv_obj_t **>(lv_event_get_user_data(event)) = nullptr; },
+            LV_EVENT_DELETE, &christmasStandbyArt);
+    } else if (!christmas && christmasStandbyArt != nullptr) {
+        lv_obj_del(christmasStandbyArt);
+    }
 }
 
 void DefaultUI::setupState() {

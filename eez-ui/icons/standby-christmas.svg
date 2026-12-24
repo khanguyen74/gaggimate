@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352" height="180" viewBox="44 140 352 180">
+  <defs>
+    <path id="flake" d="M0-14V14 M-12-7L12 7 M-12 7L12-7
+      M-4-11L0-7L4-11 M-4 11L0 7L4 11
+      M-11-2L-6-3.5L-7-9 M11 2L6 3.5L7 9
+      M-11 2L-6 3.5L-7 9 M11-2L6-3.5L7-9"
+      fill="none" stroke="#83b2c8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <use xlink:href="#flake" transform="translate(122 158) scale(.72)"/>
+  <use xlink:href="#flake" transform="translate(346 172) scale(1.07)"/>
+  <use xlink:href="#flake" transform="translate(360 292) scale(.59)"/>
+  <use xlink:href="#flake" transform="translate(118 298) scale(.88)"/>
+  <g fill="#83b2c8">
+    <circle cx="159" cy="178" r="1.5"/>
+    <circle cx="324" cy="307" r="1.3"/>
+    <circle cx="386" cy="190" r="1.5"/>
+    <circle cx="148" cy="316" r="1.3"/>
+  </g>
+  <g transform="translate(72 216) rotate(16)">
+    <path d="M-25-2C-19-14-17-34-2-36C8-38 17-30 25-24C12-27 15-13 22-2Z" fill="#db3945"/>
+    <path d="M13-26Q12-17 18-7" stroke="#aa2436" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="-28" y="-8" width="53" height="12" rx="6" fill="#f9f4ea"/>
+    <circle cx="25" cy="-23" r="7" fill="#f9f4ea"/>
+  </g>
+</svg>

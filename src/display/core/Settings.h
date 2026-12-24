@@ -321,6 +321,7 @@ class Settings {
     int getMainBrightness() const { return mainBrightness.get(); }
     int getStandbyBrightness() const { return standbyBrightness.get(); }
     int getStandbyBrightnessTimeout() const { return standbyBrightnessTimeout.get(); }
+    bool isChristmasStandbyEnabled() const { return christmasStandby.get(); }
     int getWarnWaterLevel() const { return warnWaterLevel.get(); }
     int getWarnFlush() const { return warnFlush.get(); }
     int getWarnSteamSwitch() const { return warnSteamSwitch.get(); }
@@ -457,6 +458,7 @@ class Settings {
     void setMainBrightness(int main_brightness);
     void setStandbyBrightness(int standby_brightness);
     void setStandbyBrightnessTimeout(int standby_brightness_timeout);
+    void setChristmasStandbyEnabled(bool enabled);
     void setWifiApTimeout(int timeout);
     void setSteamPumpPercentage(float steam_pump_percentage);
     void setSteamPumpCutoff(float steam_pump_cutoff);
@@ -600,6 +602,7 @@ class Settings {
     Property<int> mainBrightness{registry, "main_b", 16};
     Property<int> standbyBrightness{registry, "standby_b", 8};
     Property<int> standbyBrightnessTimeout{registry, "standby_bt", 60000}; // 60 seconds default
+    Property<bool> christmasStandby{registry, "standby_xmas", false};
     Property<int> wifiApTimeout{registry, "wifi_apt", DEFAULT_WIFI_AP_TIMEOUT_MS};
     Property<int> themeMode{registry, "theme", 0};
     Property<int> statusDisplayMode{registry, "sdm", STATUS_DISPLAY_PROGRESS};
