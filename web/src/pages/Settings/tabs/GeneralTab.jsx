@@ -341,6 +341,18 @@ export function GeneralTab({
                   onChange={onChange('standbyBrightnessTimeout')}
                 />
               </InputGroupField>
+              <SettingsFormField label={t`Standby Logo`} htmlFor='standbyLogo' noMargin>
+                <select
+                  id='standbyLogo'
+                  name='standbyLogo'
+                  className='select select-bordered w-full'
+                  value={formData.standbyLogo ?? 0}
+                  onChange={onChange('standbyLogo')}
+                >
+                  <option value={0}>{t`Standard`}</option>
+                  <option value={1}>{t`Christmas`}</option>
+                </select>
+              </SettingsFormField>
             </div>
           </div>
         </Section>
