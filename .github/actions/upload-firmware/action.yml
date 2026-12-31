@@ -52,7 +52,7 @@ runs:
 
         version="$VERSION"
         if [[ -z "$version" ]]; then
-          version=$(git describe --tags --dirty)
+          version=$(git describe --tags --dirty --match "v*")
         fi
 
         # Every file that belongs to this target, in upload order.
